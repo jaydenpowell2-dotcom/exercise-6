@@ -44,7 +44,6 @@ if submitted:
             "Pclass": pclass, "Sex": sex, "Age": age, "SibSp": sibsp,
             "Fare": fare, "Embarked": {"Southampton": "S", "Cherbourg": "C", "Queenstown": "Q"}[port]
         }])
-    raise NotImplementedError("Complete TODO 3")
 
     
     prediction = int(pipeline.predict(raw)[0]) # Send the inputs to the saved pipeline
